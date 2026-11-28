@@ -1,0 +1,7 @@
+build/
+cmake-build-*/
+out/
+.vs/
+.idea/
+*.user
+compile_commands.json
